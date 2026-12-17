@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[MongoDB Atlas Security Center](https://mongodb.com)**  
-
-  Centralized security command center inside MongoDB Atlas providing real-time configuration recommendations, encryption-at-rest and queryable encryption controls, network isolation, RBAC, and automated audit alerts.
-
-
-
-- **[Wiz (Cloud Security & DSPM)](https://wiz.io)**  
-
-  Agentless Cloud-Native Application Protection Platform (CNAPP) and Data Security Posture Management (DSPM) suite that maps attack paths to cloud databases, uncovers exposed PII, and flags over-privileged database identities.
-
-
-
-- **[Cyral](https://cyral.com)**  
-
-  Stateless, identity-aware database security plane offering real-time query monitoring, dynamic data masking, just-in-time access governance, and threat protection without modifying databases or applications.
-
-
-
-- **[Imperva Data Security Fabric](https://imperva.com)**  
-
-  Comprehensive data security center delivering continuous Database Activity Monitoring (DAM), automated risk scoring, SQL injection prevention, and centralized compliance reporting across hybrid environments.
-
-
-
-- **[Vanta](https://vanta.com)**  
-
-  Automated trust management and security posture platform continuously monitoring database encryption, backup policies, access reviews, and configuration drift for SOC 2, ISO 27001, and HIPAA.
-
-
-
-- **[Drata](https://drata.com)**  
-
-  Continuous security and compliance control plane integrating with cloud database providers to verify encryption, network isolation, and access controls in real time.
-
-
-
-- **[IBM Security Guardium](https://ibm.com)**  
-
-  Enterprise data security center combining sensitive data discovery, vulnerability assessments, real-time activity monitoring, and automated threat response across relational and NoSQL databases.
-
-
-
-- **[Nightfall AI](https://nightfall.ai)**  
-
-  AI-native Data Loss Prevention (DLP) and security platform scanning databases, data lakes, and SaaS apps to detect, classify, and redact exposed PII, PHI, credentials, and API keys.
-
-
-
-- **[Snyk](https://snyk.io)**  
-
-  Developer security platform scanning database container images, Kubernetes manifests, Terraform/OpenTofu database modules, and ORM dependencies for known vulnerabilities and misconfigurations.
-
-
-
-- **[Lacework (FortiCNAPP)](https://lacework.com)**  
-
-  Data-driven cloud security platform using behavioral anomaly detection to monitor database workloads, identity privileges, and cloud configuration posture across multi-cloud environments.
+| Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
+| :--- | :--- | :--- | :--- | :--- |
+| **[IBM Security Guardium](https://ibm.com)** | Enterprise data security center combining sensitive data discovery, vulnerability assessments, real-time activity monitoring, and automated threat response across relational and NoSQL databases. | Starts at ~$3,600/yr per Resource Unit (add-on modules; core enterprise quote-based) | 30-day free trial (AWS Marketplace / Insights SaaS) + 3-day sandbox demo; 90-day trial for Db2 non-prod | $67.54B annual revenue (IBM, FY2025) |
+| **[Imperva Data Security Fabric](https://imperva.com)** | Comprehensive data security center delivering continuous Database Activity Monitoring (DAM), automated risk scoring, SQL injection prevention, and centralized compliance reporting across hybrid environments. | Enterprise subscription (quote-based by protected DBs/endpoints) | Guided Proof of Concept (PoC) trial via sales (no self-serve free tier; 30-day trials on select edge products) | €22.14B (~$24B) annual revenue (Thales, FY2025) |
+| **[Lacework (FortiCNAPP)](https://lacework.com)** | Data-driven cloud security platform using behavioral anomaly detection to monitor database workloads, identity privileges, and cloud configuration posture across multi-cloud environments. | Starts at ~$5,000/yr baseline (scales per vCPU/workload bundle) | Guided enterprise PoC / free trial via sales or AWS Marketplace (no permanent free tier) | $6.80B annual revenue (Fortinet, FY2025) |
+| **[MongoDB Atlas Security Center](https://mongodb.com)** | Centralized security command center inside MongoDB Atlas providing real-time configuration recommendations, encryption-at-rest and queryable encryption controls, network isolation, RBAC, and automated audit alerts. | Flex tier starts at $0.011/hr (capped ~$30/mo); Dedicated M10 starts at $0.08/hr (~$57/mo) | **Free forever (M0):** 512 MB storage, shared RAM/vCPU, max 500 concurrent connections, ~100 CRUD ops/sec | $2.46B annual revenue (MongoDB, FY2026) |
+| **[Wiz (Cloud Security & DSPM)](https://wiz.io)** | Agentless Cloud-Native Application Protection Platform (CNAPP) and Data Security Posture Management (DSPM) suite that maps attack paths to cloud databases, uncovers exposed PII, and flags over-privileged database identities. | Starts at ~$24,000–$25,000/yr (baseline ~100 cloud workloads) | Time-bound guided PoC trial in a read-only environment via sales (no self-serve free tier) | $1B+ ARR / $32B acquisition by Alphabet (2026) |
+| **[Cyral](https://cyral.com)** | Stateless, identity-aware database security plane offering real-time query monitoring, dynamic data masking, just-in-time access governance, and threat protection without modifying databases or applications. | Base tiers start at ~$50/mo (full enterprise DAM/masking quote-based) | Limited freemium/entry tier ($0/forever for basic discovery) or guided PoC trial via Varonis sales | $716M TTM revenue (Varonis, 2026) |
+| **[Vanta](https://vanta.com)** | Automated trust management and security posture platform continuously monitoring database encryption, backup policies, access reviews, and configuration drift for SOC 2, ISO 27001, and HIPAA. | Starts at ~$7,500–$10,000/yr (Essentials tier, single framework) | Short guided PoC trial (a few days) via sales demo (no permanent free tier) | $400M ARR / $4.15B valuation (2026) |
+| **[Snyk](https://snyk.io)** | Developer security platform scanning database container images, Kubernetes manifests, Terraform/OpenTofu database modules, and ORM dependencies for known vulnerabilities and misconfigurations. | Team plan starts at $25/developer/mo (up to 10 developers) | **Free forever:** Unlimited users; 100 Snyk Code tests/mo + restricted monthly Open Source, Container & IaC scans | ~$326M ARR / $3.7B valuation |
+| **[Drata](https://drata.com)** | Continuous security and compliance control plane integrating with cloud database providers to verify encryption, network isolation, and access controls in real time. | Starts at ~$7,500–$10,000/yr (startups <50 employees, single framework) | Guided product demo & custom-scoped PoC via sales (no self-serve free trial or free tier) | ~$160M ARR / $2B–$2.2B valuation |
+| **[Nightfall AI](https://nightfall.ai)** | AI-native Data Loss Prevention (DLP) and security platform scanning databases, data lakes, and SaaS apps to detect, classify, and redact exposed PII, PHI, credentials, and API keys. | Enterprise priced per user/yr (Foundation & Premier editions, quote-based) | **7-day free Proof of Value (POV)** for Enterprise; **Free forever Developer API:** 3 GB scanned data/mo | ~$25M–$35M est. annual revenue |
 
 
 
