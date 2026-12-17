@@ -1,46 +1,48 @@
-# Awesome-Database-Security-Center
+<div align="center">
+  <img src="assets/banner.svg" alt="Awesome Database Security Center Banner - DSPM, DAM, Vulnerability Scanning & Cloud Database Security" width="100%" />
 
-## Top Database Security Center Ecosystem
+  <p>
+    <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
+    <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+    <a href="https://github.com/ishandutta2007/Awesome-Database-Security-Center/pulls"><img src="https://img.shields.io/badge/PRs-welcome-brightgreen.svg?style=flat-square" alt="PRs Welcome" /></a>
+    <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
+  </p>
+</div>
 
+# 🛡️ Awesome Database Security Center
 
-
-**Curated List of SaaS/Commercial Products & Open-Source GitHub Projects**  
-
-*Focused on Unified Database Security Posture Management (DSPM), Vulnerability Scanning, Threat Detection, Access Control & Secret Protection*  
+> **Curated List of Top Database Security SaaS Platforms & Open-Source GitHub Projects**  
+> *Focused on Unified Database Security Posture Management (DSPM), Database Activity Monitoring (DAM), Vulnerability Scanning, Runtime Threat Detection, Least-Privilege Access Control & Secret Protection.*
 
 **Last updated: December 2026**
 
+This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Database Security Centers**. These centralized security control planes monitor database attack surfaces, detect misconfigurations and exposed PII/secrets, enforce least-privilege access policies, scan database container images and IaC templates for CVEs, inspect real-time query anomalies, and maintain continuous compliance (SOC 2, ISO 27001, HIPAA, GDPR) across relational, NoSQL, and cloud-native databases.
 
+**Category Leaders:** IBM Security Guardium, Imperva Data Security Fabric, Lacework (FortiCNAPP), MongoDB Atlas Security Center, Wiz, Cyral, Vanta, Snyk, Drata, and Nightfall AI.
 
-This repository tracks notable **SaaS/commercial platforms** and **open-source projects** for **Database Security Centers**. These centralized security control planes monitor database attack surfaces, detect misconfigurations and exposed PII/secrets, enforce least-privilege access policies, scan database images and IaC templates for CVEs, inspect real-time query anomalies, and maintain continuous compliance across relational, NoSQL, and cloud-native databases.
+**Open-Source Emphasis:** Expanded with active open-source projects for self-hosting, cloud database posture assessment, secret/PII scanning, runtime threat detection, and unified security dashboards — ideal for security engineers, DBAs, DevSecOps teams, and cloud architects.
 
+---
 
+## 📑 Table of Contents
 
-**Examples** include MongoDB Security Center, Wiz, Cyral, Imperva, Vanta, Drata, Guardium, Nightfall AI, Snyk, and Lacework (the category leaders). 
+- [📊 Sector Overview & Market Dynamics](#-sector-overview--market-dynamics)
+- [☁️ SaaS/Hosted Platforms](#️-saashosted-platforms)
+- [🔓 Open-Source GitHub Projects](#-open-source-github-projects)
+- [🤝 How to Contribute](#-how-to-contribute)
+- [⭐ Star History](#-star-history)
+- [💖 Support](#-support)
+- [⚠️ Disclaimer](#️-disclaimer)
 
+---
 
+## 📊 Sector Overview & Market Dynamics
 
-**Open-source emphasis**: This section is heavily expanded with every major active project for self-hosting, cloud database posture assessment, secret/PII scanning, runtime threat detection, and unified security dashboards — ideal for security engineers, DBAs, DevSecOps teams, and cloud architects.
+The global **Database Security** market is valued at approximately **$9.6B–$10.0B in 2026** (growing at ~12% CAGR), while the specialized **Data Security Posture Management (DSPM)** segment is projected at **$1.7B–$2.5B in 2026** (25%–35%+ CAGR). Traditional database security is **mature and consolidated** around enterprise incumbents (IBM, Thales/Imperva, Oracle, Microsoft), whereas cloud-native DSPM is **moderately concentrated and rapidly consolidating** through major platform acquisitions (e.g., Alphabet/Wiz, Fortinet/Lacework, Varonis/Cyral).
 
+---
 
-
-Contributions welcome! Open a PR to add/update entries. Keep descriptions factual and link to official sites.
-
-
-
-## Table of Contents
-
-- [SaaS/Hosted Platforms](#saashosted-platforms)
-
-- [Open-Source GitHub Projects](#open-source-github-projects)
-
-- [How to Contribute](#how-to-contribute)
-
-- [Disclaimer](#disclaimer)
-
-
-
-## SaaS/Hosted Platforms
+## ☁️ SaaS/Hosted Platforms
 
 | Product | Description | Pricing (Starting Tier) | Free Tier / Trial Limits | Company Size (Revenue / Valuation) |
 | :--- | :--- | :--- | :--- | :--- |
@@ -55,140 +57,74 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 | **[Drata](https://drata.com)** | Continuous security and compliance control plane integrating with cloud database providers to verify encryption, network isolation, and access controls in real time. | Starts at ~$7,500–$10,000/yr (startups <50 employees, single framework) | Guided product demo & custom-scoped PoC via sales (no self-serve free trial or free tier) | ~$160M ARR / $2B–$2.2B valuation |
 | **[Nightfall AI](https://nightfall.ai)** | AI-native Data Loss Prevention (DLP) and security platform scanning databases, data lakes, and SaaS apps to detect, classify, and redact exposed PII, PHI, credentials, and API keys. | Enterprise priced per user/yr (Foundation & Premier editions, quote-based) | **7-day free Proof of Value (POV)** for Enterprise; **Free forever Developer API:** 3 GB scanned data/mo | ~$25M–$35M est. annual revenue |
 
+---
 
+## 🔓 Open-Source GitHub Projects
 
-## Open-Source GitHub Projects
+*Sorted by GitHub star count (descending).*
 
-
-
-- **[Prowler](https://github.com)**  
-
-  Flagship open-source cloud security posture management (CSPM/DSPM) platform executing hundreds of automated checks across AWS RDS, Aurora, DynamoDB, Azure SQL, and GCP Cloud SQL with a unified dashboard.
-
-
-
-- **[Trivy (Aqua Security)](https://github.com)**  
-
+- **[Trivy (Aqua Security)](https://github.com/aquasecurity/trivy)** [![GitHub stars](https://img.shields.io/github/stars/aquasecurity/trivy?style=social&color=white)](https://github.com/aquasecurity/trivy/stargazers)  
   All-in-one open-source security scanner for detecting CVEs, misconfigurations, and exposed database credentials across container images, Kubernetes clusters, and Infrastructure-as-Code files.
 
+- **[Gitleaks](https://github.com/gitleaks/gitleaks)** [![GitHub stars](https://img.shields.io/github/stars/gitleaks/gitleaks?style=social&color=white)](https://github.com/gitleaks/gitleaks/stargazers)  
+  Fast, lightweight SAST tool for detecting hardcoded database passwords, connection strings, API keys, and tokens in Git repositories and CI/CD pipelines.
 
+- **[TruffleHog](https://github.com/trufflesecurity/trufflehog)** [![GitHub stars](https://img.shields.io/github/stars/trufflesecurity/trufflehog?style=social&color=white)](https://github.com/trufflesecurity/trufflehog/stargazers)  
+  Open-source secret scanner that discovers, classifies, and verifies leaked database credentials and secrets across Git, S3, Docker images, and cloud environments.
 
-- **[Wazuh](https://github.com)**  
-
-  Unified open-source XDR and SIEM security center providing log analysis, file integrity monitoring, vulnerability detection, and active threat alerting for PostgreSQL, MySQL, MongoDB, and Oracle.
-
-
-
-- **[Teleport (Community Edition)](https://github.com)**  
-
+- **[Teleport (Community Edition)](https://github.com/gravitational/teleport)** [![GitHub stars](https://img.shields.io/github/stars/gravitational/teleport?style=social&color=white)](https://github.com/gravitational/teleport/stargazers)  
   Open-source identity-native security plane replacing static database passwords with short-lived certificates, RBAC, and complete SQL/NoSQL session recording.
 
+- **[Wazuh](https://github.com/wazuh/wazuh)** [![GitHub stars](https://img.shields.io/github/stars/wazuh/wazuh?style=social&color=white)](https://github.com/wazuh/wazuh/stargazers)  
+  Unified open-source XDR and SIEM security center providing log analysis, file integrity monitoring, vulnerability detection, and active threat alerting for PostgreSQL, MySQL, MongoDB, and Oracle.
 
+- **[Prowler](https://github.com/prowler-cloud/prowler)** [![GitHub stars](https://img.shields.io/github/stars/prowler-cloud/prowler?style=social&color=white)](https://github.com/prowler-cloud/prowler/stargazers)  
+  Flagship open-source cloud security posture management (CSPM/DSPM) platform executing hundreds of automated checks across AWS RDS, Aurora, DynamoDB, Azure SQL, and GCP Cloud SQL with a unified dashboard.
 
-- **[OpenBao](https://github.com)**  
+- **[Kubescape](https://github.com/kubescape/kubescape)** [![GitHub stars](https://img.shields.io/github/stars/kubescape/kubescape?style=social&color=white)](https://github.com/kubescape/kubescape/stargazers)  
+  CNCF open-source Kubernetes security platform scanning database operator deployments, StatefulSets, RBAC permissions, and network policies against NSA-CISA and CIS benchmarks.
 
-  Linux Foundation-backed open-source secrets and encryption management platform offering dynamic database credential generation, automated rotation, and Transit Encryption-as-a-Service.
-
-
-
-- **[Falco](https://github.com)**  
-
+- **[Falco](https://github.com/falcosecurity/falco)** [![GitHub stars](https://img.shields.io/github/stars/falcosecurity/falco?style=social&color=white)](https://github.com/falcosecurity/falco/stargazers)  
   CNCF cloud-native runtime security engine powered by eBPF that detects anomalous shell executions, unauthorized file reads, and suspicious network activity inside database containers.
 
+- **[OpenBao](https://github.com/openbao/openbao)** [![GitHub stars](https://img.shields.io/github/stars/openbao/openbao?style=social&color=white)](https://github.com/openbao/openbao/stargazers)  
+  Linux Foundation-backed open-source secrets and encryption management platform offering dynamic database credential generation, automated rotation, and Transit Encryption-as-a-Service.
 
+- **[Checkov](https://github.com/bridgecrewio/checkov)** [![GitHub stars](https://img.shields.io/github/stars/bridgecrewio/checkov?style=social&color=white)](https://github.com/bridgecrewio/checkov/stargazers)  
+  Static code analysis tool for Infrastructure-as-Code (Terraform, CloudFormation, Kubernetes, Bicep) that catches unencrypted databases, public RDS snapshots, and overly permissive security groups before deployment.
 
-- **[Steampipe](https://github.com)**  
-
+- **[Steampipe](https://github.com/turbot/steampipe)** [![GitHub stars](https://img.shields.io/github/stars/turbot/steampipe?style=social&color=white)](https://github.com/turbot/steampipe/stargazers)  
   Zero-ETL security posture engine allowing security teams to query cloud database configurations, public snapshots, encryption status, and CIS benchmarks using standard SQL.
 
+- **[CloudQuery](https://github.com/cloudquery/cloudquery)** [![GitHub stars](https://img.shields.io/github/stars/cloudquery/cloudquery?style=social&color=white)](https://github.com/cloudquery/cloudquery/stargazers)  
+  High-performance open-source ELT framework for cloud asset inventory and security posture, syncing cloud database metadata into PostgreSQL, ClickHouse, or Snowflake for SQL-based compliance auditing.
 
+---
 
-- **[Cartography (Lyft / CNCF)](https://github.com)**  
+## 🤝 How to Contribute
 
-  Open-source security asset graph powered by Neo4j that maps attack paths connecting public endpoints, IAM roles, compute instances, and cloud databases.
+Contributions are welcome! Please open a Pull Request to add or update entries. Keep descriptions factual, include official links, and follow the existing table/list formatting.
 
+---
 
+## ⭐ Star History
 
-- **[Cloud Custodian](https://github.com)**  
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-Database-Security-Center&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-Database-Security-Center&type=date&legend=top-left)
 
-  CNCF declarative rules engine for real-time cloud governance and security remediation, automatically isolating unencrypted or publicly accessible cloud databases.
+---
 
+## 💖 Support
 
+Thank you for visiting **Awesome Database Security Center**! If you find this curated list helpful:
 
-- **[Checkov (Bridgecrew)](https://github.com)**  
+- ⭐ **Star** this repository to help others discover it
+- 🍴 **Fork** it to customize your own security stack
+- 📢 **Share** it with your security, DevSecOps, and DBA teams
 
-  Static code analysis tool for Infrastructure-as-Code that prevents insecure database configurations (such as public RDS instances or disabled encryption) in Terraform, CloudFormation, and Kubernetes before deployment.
+☕ **[Buy me a coffee / Sponsor on GitHub](https://github.com/sponsors/ishandutta2007)**
 
+---
 
+## ⚠️ Disclaimer
 
-- **[Gitleaks](https://github.com)**  
-
-  Fast, lightweight open-source secret scanner for detecting hardcoded database connection strings, passwords, and API keys across Git repositories and CI/CD pipelines.
-
-
-
-- **[TruffleHog](https://github.com)**  
-
-  Open-source credential discovery and verification engine capable of finding and actively validating leaked database URIs and secrets across codebases, buckets, and logs.
-
-
-
-- **[Acra (Cossack Labs)](https://github.com)**  
-
-  Open-source database security suite acting as a cryptographic proxy with SQL firewalling, intrusion detection, query poisoning protection, and field-level encryption.
-
-
-
-- **[pgAudit](https://github.com)**  
-
-  Production-grade PostgreSQL extension delivering granular session and object-level SQL audit trails required for enterprise security monitoring and compliance.
-
-
-
-- **[Presidio (Microsoft)](https://github.com)**  
-
-  Open-source PII detection and anonymization engine for discovering, classifying, and redacting sensitive personal data inside structured database tables and text fields.
-
-
-
-- **[DefectDojo](https://github.com)**  
-
-  Open-source application and infrastructure vulnerability management center for aggregating, deduplicating, and tracking database security findings across scanners.
-
-
-
-- **[Boundary (HashiCorp)](https://github.com)**  
-
-  Open-source zero-trust access controller providing brokered, audited, just-in-time sessions to private databases without exposing network endpoints or credentials.
-
-
-
-- **[Open Policy Agent (OPA)](https://github.com)**  
-
-  CNCF declarative policy engine used to enforce fine-grained authorization and security guardrails across database proxies, Kubernetes admission controllers, and microservices.
-
-
-
-- **[ScoutSuite (NCC Group)](https://github.com)**  
-
-  Multi-cloud security auditing tool that inspects cloud provider APIs to surface database configuration risks, overly permissive security groups, and missing backups.
-
-
-
-- **[InSpec (Chef)](https://github.com)**  
-
-  Open-source compliance and security testing framework providing automated CIS hardening benchmarks for PostgreSQL, MySQL, MariaDB, MongoDB, and Oracle servers.
-
-
-
-### Additional Strong Open-Source Options
-
-
-
-- **[Infisical](https://github.com)** — Open-source secrets management platform offering dynamic database lease generation, secret scanning, and automated credential rotation.
-
-- **[Kubescape](https://github.com)** — CNCF Kubernetes security platform scanning stateful database workloads, RBAC permissions, and network policies against NSA/CISA and CIS frameworks.
-
-- **[PostgreSQL Anonymizer (`postgresql_anonymizer`)](https://github.com)** — Open-source PostgreSQL extension providing declarative dynamic and static data masking to protect sensitive PII columns.
-
-- **[Piicatcher](https://github.com)** — Open-source scanner for discovering and cataloging PII/PHI columns across PostgreSQL, MySQL, Snowflake, BigQuery, and Redshift.
+This repository is for informational and educational purposes only. Pricing, free tier limits, and company valuations/revenues are based on publicly available data and may change over time. Always verify current details with the respective vendors.
